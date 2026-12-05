@@ -4,6 +4,14 @@
   "editor.codeActionsOnSave": {
     "source.fixAll": "explicit"
   },
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    // inspired by https://github.com/antfu/vscode-file-nesting-config
+    "*": "${basename}.*",
+    "package.json": ".editorconfig, .gitattributes, .gitignore, .markdownlint.jsonc, .prettierignore, eslint.config.mjs, package.json.md, pnpm-lock.yaml, pnpm-workspace.yaml, tsconfig.json",
+    "README.md": "LICENSE"
+  },
 
   "files.exclude": {
     "**/.DS_Store": true
