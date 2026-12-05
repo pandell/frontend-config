@@ -24,7 +24,7 @@ import lib.*
  * mvn --file .teamcity teamcity-configs:generate
  */
 
-version = "2026.2"
+version = "2026.3"
 
 // Prefixes of packages included in this monorepo.
 enum class NpmPackagePrefix {
@@ -228,6 +228,7 @@ val publishConfig =
 // Top-level frontend configurations project.
 project {
     params {
+        param(name = "GitRepoName", value = "frontend-config")
         param(name = "env.PATH", value = "%env.PATH%:%pandell.agent.node.v24.dir%/bin")
     }
 
