@@ -388,7 +388,7 @@ function createWebpackConfigForMode(
     appVersion = "0.0.0.0",
     define,
     entry,
-    extendWebpackConfig = (config) => config,
+    extendWebpackConfig = (config: WebpackConfigurationWithDevServer) => config,
     clientHost: host = "localhost",
     port = 10000,
     skipOpen = envIsTrue("WEBPACK_SKIP_OPEN"),
@@ -565,6 +565,7 @@ function createWebpackConfigForMode(
       rules,
       noParse: settings.noParse,
       // report missing exports as errors instead of warnings
+      // eslint-disable-next-line @typescript-eslint/no-deprecated
       strictExportPresence: true,
     },
     optimization: {
