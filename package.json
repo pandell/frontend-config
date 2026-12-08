@@ -14,10 +14,10 @@
     "@pandell/prettier-config": "workspace:*",
     "@pandell/typescript-config": "workspace:*",
     "@typescript/native": "npm:typescript@^7.1.1-rc",
-    "browserslist": "^4.29.3",
+    "browserslist": "^4.29.6",
     "eslint": "^10.16.0",
     "eslint-formatter-teamcity": "^2.0.1",
-    "prettier": "^3.9.9",
+    "prettier": "^3.10.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "eslint-formatter-teamcity": {

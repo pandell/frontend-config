@@ -14,5 +14,9 @@ minimumReleaseAgeExclude:
   - "@pnpm/*"
   - "pnpm"
 
+# https://pnpm.io/settings/dependency-resolution#overrides
+overrides:
+  css-what: "^8.1.0" # transitive dependency of "@pandell/webpack-config" with security fixes
+
 # https://pnpm.io/cli/run#shellemulator
 shellEmulator: true
