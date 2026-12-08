@@ -18,10 +18,10 @@
   },
   "main": "index.js",
   "peerDependencies": {
-    "stylelint": ">= 16",
-    "stylelint-config-standard": ">= 37",
+    "stylelint": ">= 18",
+    "stylelint-config-standard": ">= 41",
     "stylelint-no-unsupported-browser-features": ">= 8",
-    "stylelint-order": ">= 6"
+    "stylelint-order": ">= 9"
   },
   "publishConfig": {
     "access": "public"
