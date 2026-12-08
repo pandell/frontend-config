@@ -8,12 +8,12 @@
     "verify": "pnpm run format && pnpm run build && pnpm run lint",
     "versions": "echo '[node]' && node --version && echo '\n[pnpm]' && pnpm --version && echo '\n[prettier]' && prettier --version && echo '\n[eslint]' && eslint --version && echo '\n[tsc]' && tsc --version && echo '\n[browserslist]' && browserslist --version"
   },
-  "packageManager": "pnpm@12.27.0",
+  "packageManager": "pnpm@12.28.0",
   "devDependencies": {
     "@pandell/eslint-config": "workspace:*",
     "@pandell/prettier-config": "workspace:*",
     "@pandell/typescript-config": "workspace:*",
-    "@typescript/native": "npm:typescript@^7.1.0-dev.20261202.1",
+    "@typescript/native": "npm:typescript@^7.1.1-rc",
     "browserslist": "^4.29.3",
     "eslint": "^10.16.0",
     "eslint-formatter-teamcity": "^2.0.1",
