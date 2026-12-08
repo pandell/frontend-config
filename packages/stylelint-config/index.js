@@ -8,10 +8,7 @@ module.exports = {
   rules: {
     "alpha-value-notation": null,
     "at-rule-no-unknown": [true, { "ignoreAtRules": ["mixin", "define-mixin"] }],
-    "at-rule-prelude-no-invalid": [
-      true,
-      { "ignoreAtRules": ["media", "mixin", "custom-selector"] },
-    ],
+    "at-rule-prelude-no-invalid": [true, { "ignoreAtRules": ["mixin", "custom-selector"] }],
     "color-function-notation": null,
     "color-named": "always-where-possible",
     "custom-property-pattern": null,
