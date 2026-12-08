@@ -1,4 +1,4 @@
-// Version 2026-05-23
+// Version 2026-11-25
 // spell-checker:words dotnetcoresdk dotnettool resharper
 
 @file:Suppress("unused")
@@ -10,6 +10,7 @@ import jetbrains.buildServer.configs.kotlin.buildFeatures.*
 import jetbrains.buildServer.configs.kotlin.buildSteps.*
 import jetbrains.buildServer.configs.kotlin.failureConditions.*
 import jetbrains.buildServer.configs.kotlin.vcs.*
+import java.io.File
 
 fun createVcsRootFor(
     repositoryName: String,
@@ -53,10 +54,10 @@ fun FailureConditions.failOnNonZero(
     }
 }
 
-fun FailureConditions.failOnInspectionOrTestIssues() {
-    failOnNonZero(BuildFailureOnMetric.MetricType.INSPECTION_ERROR_COUNT)
-    failOnNonZero(BuildFailureOnMetric.MetricType.INSPECTION_WARN_COUNT)
-    failOnNonZero(BuildFailureOnMetric.MetricType.TEST_FAILED_COUNT)
+fun FailureConditions.failOnInspectionOrTestIssues(stopBuildOnFailure: Boolean = true) {
+    failOnNonZero(BuildFailureOnMetric.MetricType.INSPECTION_ERROR_COUNT, stopBuildOnFailure)
+    failOnNonZero(BuildFailureOnMetric.MetricType.INSPECTION_WARN_COUNT, stopBuildOnFailure)
+    failOnNonZero(BuildFailureOnMetric.MetricType.TEST_FAILED_COUNT, stopBuildOnFailure)
 }
 
 fun BuildSteps.reSharperInspectionsFor(
@@ -89,6 +90,14 @@ fun BuildSteps.cleanupAttachedDatabasesViaTool(
 ) {
     script {
         this.name = name
+
+        // Run this cleanup step even when the earlier test build step fails.
+        // We are intentionally not using "ALWAYS_EVEN_IF_BUILD_IS_STOPPING";
+        // skipping cleanup on a cancelled build is acceptable because this step
+        // also runs before the tests, so anything left behind is cleared at the
+        // start of the next build on that agent.
+        executionMode = BuildStep.ExecutionMode.ALWAYS
+
         val tool = if (version == null) "pandell.pli.dotnettool" else "pandell.pli.dotnettool@$version"
         scriptContent =
             """
@@ -96,3 +105,8 @@ fun BuildSteps.cleanupAttachedDatabasesViaTool(
             """
     }
 }
+
+fun embedScript(path: String): String =
+    File(DslContext.baseDir, path)
+        .bufferedReader()
+        .use { it.readText() }
