@@ -20,7 +20,6 @@ import type {
   WebpackPluginFunction,
   WebpackPluginInstance,
 } from "webpack";
-// eslint-disable-next-line import-x/no-named-as-default
 import webpack from "webpack";
 
 // The following is used as importing these directly causes an issue due to
