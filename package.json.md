@@ -17,4 +17,4 @@ All dependencies are up-to-date at this time.
 
 ## Resolutions
 
-No resolutions are needed at this time.
+See `pnpm-workspace.yaml/overrides`.

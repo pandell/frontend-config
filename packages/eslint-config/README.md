@@ -9,8 +9,8 @@ Add the following to your `package.json`:
 ```jsonc
 {
   "devDependencies": {
-    "@pandell/eslint-config": "^10.4.0",
-    "eslint": "^10.11.0",
+    "@pandell/eslint-config": "^10.5.0",
+    "eslint": "^10.16.0",
     // ...
   },
   // ...

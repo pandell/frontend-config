@@ -1,7 +1,7 @@
 {
   "name": "@pandell/eslint-config",
   "type": "module",
-  "version": "10.4.0",
+  "version": "10.5.0",
   "description": "Pandell ESLint shared config",
   "keywords": [
     "eslint",
@@ -28,23 +28,23 @@
     "prepack": "node ../../tools/clean-package-json.mjs"
   },
   "dependencies": {
-    "@eslint-react/eslint-plugin": "^5.23.1",
+    "@eslint-react/eslint-plugin": "^5.30.8",
     "@eslint/core": "^1.2.1",
     "@eslint/js": "^10.0.1",
-    "@tanstack/eslint-plugin-query": "^5.104.0",
-    "@typescript-eslint/utils": "^8.71.0",
-    "@vitest/eslint-plugin": "^1.6.27",
-    "eslint-import-resolver-typescript": "^4.4.5",
-    "eslint-plugin-import-x": "^4.17.1",
-    "eslint-plugin-jest-dom": "^5.10.1",
-    "eslint-plugin-jsdoc": "^65.0.0",
-    "eslint-plugin-react-refresh": "^0.5.7",
+    "@tanstack/eslint-plugin-query": "^5.108.6",
+    "@typescript-eslint/utils": "^8.75.0",
+    "@vitest/eslint-plugin": "^1.6.28",
+    "eslint-import-resolver-typescript": "^4.4.6",
+    "eslint-plugin-import-x": "^4.19.0",
+    "eslint-plugin-jest-dom": "^5.12.0",
+    "eslint-plugin-jsdoc": "^65.7.4",
+    "eslint-plugin-react-refresh": "^0.5.8",
     "eslint-plugin-simple-import-sort": "^14.0.0",
-    "eslint-plugin-testing-library": "^7.16.2",
-    "typescript-eslint": "^8.71.0"
+    "eslint-plugin-testing-library": "^7.16.3",
+    "typescript-eslint": "^8.75.0"
   },
   "devDependencies": {
-    "eslint": "^10.11.0",
+    "eslint": "^10.16.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "peerDependencies": {
