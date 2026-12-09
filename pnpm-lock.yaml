@@ -315,7 +315,7 @@ importers:
   packages/typescript-config:
     dependencies:
       typescript:
-        specifier: '>= 5'
+        specifier: '>= 6'
         version: 7.0.2
 
   packages/webpack-config:

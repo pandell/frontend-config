@@ -20,7 +20,7 @@
     "tsconfig.json"
   ],
   "peerDependencies": {
-    "typescript": ">= 5"
+    "typescript": ">= 6"
   },
   "publishConfig": {
     "access": "public"
