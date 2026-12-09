@@ -1,28 +1,32 @@
 {
+  // 2026-12-09, milang: checked against Vite template https://github.com/vitejs/vite/releases/tag/create-vite%409.4.0
   "$schema": "https://json.schemastore.org/tsconfig",
   "compilerOptions": {
+    // "allowArbitraryExtensions": true, // in Vite template
+    // "allowImportingTsExtensions": true, // in Vite template
     "erasableSyntaxOnly": true,
-    "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "importHelpers": true,
-    "incremental": true,
+    "esModuleInterop": true, // not in Vite template
+    "forceConsistentCasingInFileNames": true, // not in Vite template
+    "importHelpers": true, // not in Vite template
+    "incremental": true, // not in Vite template
     "jsx": "react-jsx",
-    "lib": ["ES2020", "DOM", "DOM.Iterable"],
-    "module": "ESNext",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "module": "esnext",
     "moduleDetection": "force",
     "moduleResolution": "bundler",
+    // "noEmit": true, // in Vite template
     "noFallthroughCasesInSwitch": true,
-    "noImplicitReturns": true,
-    "noUncheckedSideEffectImports": true,
+    "noImplicitReturns": true, // not in Vite template
+    "noUncheckedSideEffectImports": true, // not in Vite template
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "removeComments": false,
-    "resolveJsonModule": true,
+    "removeComments": false, // not in Vite template
+    "resolveJsonModule": true, // not in Vite template
     "skipLibCheck": true,
-    "sourceMap": true,
-    "strict": true,
-    "target": "ES2020",
-    "useDefineForClassFields": true,
+    "sourceMap": true, // not in Vite template
+    "strict": true, // not in Vite template
+    "target": "es2023",
+    "useDefineForClassFields": true, // not in Vite template
     "verbatimModuleSyntax": true
   }
 }
