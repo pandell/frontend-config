@@ -58,7 +58,7 @@ fun BuildSteps.execNpmPack(npmPackagePrefix: NpmPackagePrefix) {
 val buildNpmPackages =
     BuildType {
         id("Build")
-        name = "1. Build"
+        name = "Build"
         artifactRules =
             """
             *.tgz
@@ -132,7 +132,7 @@ val buildNpmPackages =
 val publishConfig =
     BuildType {
         id("Publish")
-        name = "2. Publish"
+        name = "Publish"
         type = BuildTypeSettings.Type.DEPLOYMENT
         enablePersonalBuilds = false
         maxRunningBuilds = 1
