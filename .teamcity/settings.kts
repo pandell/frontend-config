@@ -229,7 +229,7 @@ val publishConfig =
 project {
     params {
         param(name = "GitRepoName", value = "frontend-config")
-        param(name = "env.PATH", value = "%env.PATH%:%pandell.agent.node.v24.dir%/bin")
+        param(name = "env.PATH", value = "%env.PATH%:%pandell.agent.node.v26.dir%/bin")
     }
 
     buildType(buildNpmPackages)
