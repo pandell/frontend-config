@@ -248,8 +248,8 @@ importers:
         specifier: ^5.12.1
         version: 5.12.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint-plugin-jsdoc:
-        specifier: ^65.8.0
-        version: 65.8.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.1-rc)
+        specifier: ^65.8.5
+        version: 65.8.5(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.1-rc)
       eslint-plugin-react-refresh:
         specifier: ^0.5.8
         version: 0.5.8(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
@@ -587,8 +587,8 @@ packages:
     resolution: {integrity: sha512-K8M2b2ixqOiF5B+qYJIWIznFtvbD8biX2mj31pXmXAaTRUUd2x6anAFZk4GVGXz7sX9tOkx+z6TaQc/paeVCeg==}
     engines: {node: ^22.16.0 || >=24.0.0}
 
-  '@es-joy/jsdoccomment@1.2.8':
-    resolution: {integrity: sha512-mOhviFn5rB4P3FbNfHwO1Kzw1rrEWjtgK9nQe9R7LfPqRDWvLZN7CX0xvt+CdeDP5EeIXCZFXvwkpyEtV6iajw==}
+  '@es-joy/jsdoccomment@1.2.11':
+    resolution: {integrity: sha512-uvX3jZu6b31M7Qhzi3AufzuGze4X59cf6BkzILr49v9h58TNpC1ZcT8uTNMQEg/RiP43Q96NX9yoEJ2W1W5qnA==}
     engines: {node: ^22.22.2 || >=24.15.0}
 
   '@es-joy/resolve.exports@1.2.0':
@@ -1931,8 +1931,8 @@ packages:
       '@testing-library/dom':
         optional: true
 
-  eslint-plugin-jsdoc@65.8.0:
-    resolution: {integrity: sha512-UmFaWcLmjOJGAp5j/fCVpUfyjYT4VrwIEYi4mREVg+5Tqp20W/oig6ytZ4dq6Pi/mhHG8waDuD6nZUadcGMDkg==}
+  eslint-plugin-jsdoc@65.8.5:
+    resolution: {integrity: sha512-Ww1rsvwbrqxbOWluvG8GzfmlqOh7kNugNoA+GJ60gQnEptB55AmB7EEd6vT2/MFUK65JD7ITQlFwmpnJ/nNzHw==}
     engines: {node: ^22.22.2 || >=24.15.0}
     peerDependencies:
       eslint: ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -3677,7 +3677,7 @@ snapshots:
     dependencies:
       '@es-joy/estraverse': 7.1.1
       '@es-joy/esutils': 3.0.0
-      '@es-joy/jsdoccomment': 1.2.8
+      '@es-joy/jsdoccomment': 1.2.11
       '@types/estree': 1.0.11
       esprima: 4.0.1
       optionator: 0.9.4
@@ -3690,7 +3690,7 @@ snapshots:
     dependencies:
       '@types/estree': 1.0.11
 
-  '@es-joy/jsdoccomment@1.2.8':
+  '@es-joy/jsdoccomment@1.2.11':
     dependencies:
       '@types/estree': 1.0.11
       '@typescript-eslint/types': 8.76.0
@@ -4910,10 +4910,10 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       requireindex: 1.2.0
 
-  eslint-plugin-jsdoc@65.8.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.1-rc):
+  eslint-plugin-jsdoc@65.8.5(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.1-rc):
     dependencies:
       '@es-joy/escodegen': 5.0.1
-      '@es-joy/jsdoccomment': 1.2.8
+      '@es-joy/jsdoccomment': 1.2.11
       '@es-joy/resolve.exports': 1.2.0
       '@typescript-eslint/utils': 8.76.0(@typescript/typescript6@6.0.2)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.1-rc)
       are-docs-informative: 0.1.2
